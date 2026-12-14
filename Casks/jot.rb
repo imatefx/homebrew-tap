@@ -1,6 +1,6 @@
 cask "jot" do
-  version "0.3.6"
-  sha256 "263acc31e968bc0236c843a1ab0900782f9e96fef80192e8590e10105d7e71ba"
+  version "0.4.0"
+  sha256 "3ba5537c3bb7f4ae8dc2c3fa6efdafc066b08608e7d2907cf3ce14b743ef2d1d"
 
   url "https://downloads.jot-editor.com/releases/#{version}/jot_#{version}_macos-aarch64.dmg"
   name "Jot"
