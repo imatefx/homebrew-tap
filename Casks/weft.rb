@@ -1,6 +1,6 @@
 cask "weft" do
-  version "1.0.0"
-  sha256 "ef9d214a47d43deae336426d36cf8db55d5bb1905e5a10d305b1366dc9ac21f5"
+  version "1.0.1"
+  sha256 "eb20495420515a010eddff14e4e855fcdb3b08fce1a4c06089f7a2ce0e6e8d49"
 
   url "https://downloads.weft-editor.com/releases/#{version}/weft_#{version}_macos-aarch64.dmg"
   name "Weft"
