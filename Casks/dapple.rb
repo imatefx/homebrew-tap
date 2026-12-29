@@ -1,6 +1,6 @@
 cask "dapple" do
-  version "0.9.0"
-  sha256 "c00f11beb13b18aa420f3ed3ff3a47ee3b244d2738c3fea18619f77a5348f053"
+  version "0.9.1"
+  sha256 "aad1379087d4cd929d7e6bffc97da1c8741720465f166cb40543b7af14c98ace"
 
   url "https://dapple-downloads.imatefx.com/releases/#{version}/dapple_#{version}_macos-aarch64.dmg"
   name "Dapple"
